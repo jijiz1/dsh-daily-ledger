@@ -1,0 +1,5 @@
+# Adds the host-side daily ledger. It listens to committed session events and
+# registers three model-facing tools; no browser bundle or external service is used.
+- insert:
+    - id: daily-ledger
+      name: dsh-daily-ledger
